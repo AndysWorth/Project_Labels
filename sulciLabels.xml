@@ -240,4 +240,100 @@
   <Number>902</Number>
   <RGBColor>000 255 255</RGBColor>
 </Label>
+<Label>
+  <Name>cbmPrecentral</Name>
+  <Number>400</Number>
+  <RGBColor>185 67 130</RGBColor>
+  <Kind>SulciLine</Kind>
+</Label>
+<Label>
+  <Name>cbmPreculminate</Name>
+  <Number>401</Number>
+  <RGBColor>66 141 74</RGBColor>
+  <Kind>SulciLine</Kind>
+</Label>
+<Label>
+  <Name>cbmIntraculminate</Name>
+  <Number>402</Number>
+  <RGBColor>109 57 119</RGBColor>
+  <Kind>SulciLine</Kind>
+</Label>
+<Label>
+  <Name>cbmPrimary</Name>
+  <Number>403</Number>
+  <RGBColor>118 94 82</RGBColor>
+  <Kind>SulciLine</Kind>
+</Label>
+<Label>
+  <Name>cbmSuperior Posterior</Name>
+  <Number>404</Number>
+  <RGBColor>55 167 217</RGBColor>
+  <Kind>SulciLine</Kind>
+</Label>
+<Label>
+  <Name>cbmHorizontal</Name>
+  <Number>405</Number>
+  <RGBColor>243 233 116</RGBColor>
+  <Kind>SulciLine</Kind>
+</Label>
+<Label>
+  <Name>cbmAnsoparamedian</Name>
+  <Number>406</Number>
+  <RGBColor>46 55 125</RGBColor>
+  <Kind>SulciLine</Kind>
+</Label>
+<Label>
+  <Name>cbmPrepyramidal-Prebiventer</Name>
+  <Number>407</Number>
+  <RGBColor>74 155 77</RGBColor>
+  <Kind>SulciLine</Kind>
+</Label>
+<Label>
+  <Name>cbmIntrabiventer</Name>
+  <Number>408</Number>
+  <RGBColor>129 83 76</RGBColor>
+  <Kind>SulciLine</Kind>
+</Label>
+<Label>
+  <Name>cbmSecondary</Name>
+  <Number>409</Number>
+  <RGBColor>44 48 118</RGBColor>
+  <Kind>SulciLine</Kind>
+</Label>
+<Label>
+  <Name>cbmPosterolateral</Name>
+  <Number>410</Number>
+  <RGBColor>121 123 58</RGBColor>
+  <Kind>SulciLine</Kind>
+</Label>
+<Label>
+  <Name>cbmExtra1</Name>
+  <Number>411</Number>
+  <RGBColor>169 200 169</RGBColor>
+  <Kind>SulciLine</Kind>
+</Label>
+<Label>
+  <Name>cbmExtra2</Name>
+  <Number>412</Number>
+  <RGBColor>200 200 162</RGBColor>
+  <Kind>SulciLine</Kind>
+</Label>
+<Label>
+  <Name>cbmExtra3</Name>
+  <Number>413</Number>
+  <RGBColor>194 171 165</RGBColor>
+  <Kind>SulciLine</Kind>
+</Label>
+<Label>
+  <Name>cbmExtra4</Name>
+  <Number>414</Number>
+  <RGBColor>190 164 189</RGBColor>
+  <Kind>SulciLine</Kind>
+</Label>
+<Label>
+  <Name>cbmExtra5</Name>
+  <Number>415</Number>
+  <RGBColor>167 166 200</RGBColor>
+  <Kind>SulciLine</Kind>
+</Label>
 </LabelList>

@@ -650,5 +650,184 @@
   <Number>231</Number>
   <RGBColor> 60  60  60</RGBColor>
 </Label>
-
+<Label>
+  <Name>Left I_IV</Name>
+  <Number>300</Number>
+  <RGBColor>84 0 0</RGBColor>
+  <Kind>CerebellarParcUnit</Kind>
+</Label>
+<Label>
+  <Name>Vermis I-IV</Name>
+  <Number>301</Number>
+  <RGBColor>168 0 0</RGBColor>
+  <Kind>CerebellarParcUnit</Kind>
+</Label>
+<Label>
+  <Name>Right I_IV</Name>
+  <Number>302</Number>
+  <RGBColor>252 0 0</RGBColor>
+  <Kind>CerebellarParcUnit</Kind>
+</Label>
+<Label>
+  <Name>Left V</Name>
+  <Number>303</Number>
+  <RGBColor>0 84 0</RGBColor>
+  <Kind>CerebellarParcUnit</Kind>
+</Label>
+<Label>
+  <Name>Vermis V</Name>
+  <Number>304</Number>
+  <RGBColor>0 168 0</RGBColor>
+  <Kind>CerebellarParcUnit</Kind>
+</Label>
+<Label>
+  <Name>Right V</Name>
+  <Number>305</Number>
+  <RGBColor>0 252 0</RGBColor>
+  <Kind>CerebellarParcUnit</Kind>
+</Label>
+<Label>
+  <Name>Left VI</Name>
+  <Number>306</Number>
+  <RGBColor>0 0 84</RGBColor>
+  <Kind>CerebellarParcUnit</Kind>
+</Label>
+<Label>
+  <Name>Vermis VI</Name>
+  <Number>307</Number>
+  <RGBColor>0 0 168</RGBColor>
+  <Kind>CerebellarParcUnit</Kind>
+</Label>
+<Label>
+  <Name>Right VI</Name>
+  <Number>308</Number>
+  <RGBColor>0 0 252</RGBColor>
+  <Kind>CerebellarParcUnit</Kind>
+</Label>
+<Label>
+  <Name>Left CrusI</Name>
+  <Number>309</Number>
+  <RGBColor>0 84 84</RGBColor>
+  <Kind>CerebellarParcUnit</Kind>
+</Label>
+<Label>
+  <Name>Vermis CrusI</Name>
+  <Number>310</Number>
+  <RGBColor>0 168 168</RGBColor>
+  <Kind>CerebellarParcUnit</Kind>
+</Label>
+<Label>
+  <Name>Right CrusI</Name>
+  <Number>311</Number>
+  <RGBColor>0 252 252</RGBColor>
+  <Kind>CerebellarParcUnit</Kind>
+</Label>
+<Label>
+  <Name>Left CrusII</Name>
+  <Number>312</Number>
+  <RGBColor>84 0 84</RGBColor>
+  <Kind>CerebellarParcUnit</Kind>
+</Label>
+<Label>
+  <Name>Vermis CrusII</Name>
+  <Number>313</Number>
+  <RGBColor>168 0 168</RGBColor>
+  <Kind>CerebellarParcUnit</Kind>
+</Label>
+<Label>
+  <Name>Right CrusII</Name>
+  <Number>314</Number>
+  <RGBColor>252 0 252</RGBColor>
+  <Kind>CerebellarParcUnit</Kind>
+</Label>
+<Label>
+  <Name>Left VIIb</Name>
+  <Number>315</Number>
+  <RGBColor>84 84 0</RGBColor>
+  <Kind>CerebellarParcUnit</Kind>
+</Label>
+<Label>
+  <Name>Vermis VIIb</Name>
+  <Number>316</Number>
+  <RGBColor>168 168 0</RGBColor>
+  <Kind>CerebellarParcUnit</Kind>
+</Label>
+<Label>
+  <Name>Right VIIb</Name>
+  <Number>317</Number>
+  <RGBColor>252 252 0</RGBColor>
+  <Kind>CerebellarParcUnit</Kind>
+</Label>
+<Label>
+  <Name>Left VIIIa</Name>
+  <Number>318</Number>
+  <RGBColor>40 13 53</RGBColor>
+  <Kind>CerebellarParcUnit</Kind>
+</Label>
+<Label>
+  <Name>Vermis VIIIa</Name>
+  <Number>319</Number>
+  <RGBColor>80 26 107</RGBColor>
+  <Kind>CerebellarParcUnit</Kind>
+</Label>
+<Label>
+  <Name>Right VIIIa</Name>
+  <Number>320</Number>
+  <RGBColor>121 40 168</RGBColor>
+  <Kind>CerebellarParcUnit</Kind>
+</Label>
+<Label>
+  <Name>Left VIIIb</Name>
+  <Number>321</Number>
+  <RGBColor>84 67 67</RGBColor>
+  <Kind>CerebellarParcUnit</Kind>
+</Label>
+<Label>
+  <Name>Vermis VIIIb</Name>
+  <Number>322</Number>
+  <RGBColor>168 134 134</RGBColor>
+  <Kind>CerebellarParcUnit</Kind>
+</Label>
+<Label>
+  <Name>Right VIIIb</Name>
+  <Number>323</Number>
+  <RGBColor>252 201 201</RGBColor>
+  <Kind>CerebellarParcUnit</Kind>
+</Label>
+<Label>
+  <Name>Left IX</Name>
+  <Number>324</Number>
+  <RGBColor>84 50 16</RGBColor>
+  <Kind>CerebellarParcUnit</Kind>
+</Label>
+<Label>
+  <Name>Vermis IX</Name>
+  <Number>325</Number>
+  <RGBColor>168 100 33</RGBColor>
+  <Kind>CerebellarParcUnit</Kind>
+</Label>
+<Label>
+  <Name>Right IX</Name>
+  <Number>326</Number>
+  <RGBColor>252 151 50</RGBColor>
+  <Kind>CerebellarParcUnit</Kind>
+</Label>
+<Label>
+  <Name>Left X</Name>
+  <Number>327</Number>
+  <RGBColor>42 0 0</RGBColor>
+  <Kind>CerebellarParcUnit</Kind>
+</Label>
+<Label>
+  <Name>Vermis X</Name>
+  <Number>328</Number>
+  <RGBColor>84 0 0</RGBColor>
+  <Kind>CerebellarParcUnit</Kind>
+</Label>
+<Label>
+  <Name>Right X</Name>
+  <Number>329</Number>
+  <RGBColor>126 0 0</RGBColor>
+  <Kind>CerebellarParcUnit</Kind>
+</Label>
 </LabelList>

@@ -1,0 +1,47 @@
+300,Left_I_IV,84 0 0,CerebellarParcunit
+301,Vermis_I-IV,168 0 0 ,CerebellarParcunit
+302,Right_I_IV,252 0 0,CerebellarParcunit
+303,Left_V,0 84 0,CerebellarParcunit
+304,Vermis_V,0 168 0 ,CerebellarParcunit
+305,Right_V,0 252 0,CerebellarParcunit
+306,Left_VI,0 0 84,CerebellarParcunit
+307,Vermis_VI,0 0 168,CerebellarParcunit
+308,Right_VI,0 0 252,CerebellarParcunit
+309,Left_CrusI,0 84 84,CerebellarParcunit
+310,Vermis_CrusI,0 168 168,CerebellarParcunit
+311,Right_CrusI,0 252 252,CerebellarParcunit
+312,Left_CrusII,84 0 84,CerebellarParcunit
+313,Vermis_CrusII,168 0 168,CerebellarParcunit
+314,Right_CrusII,252 0 252,CerebellarParcunit
+315,Left_VIIb,84 84 0,CerebellarParcunit
+316,Vermis_VIIb,168 168 0,CerebellarParcunit
+317,Right_VIIb,252 252 0,CerebellarParcunit
+318,Left_VIIIa,40 13 53,CerebellarParcunit
+319,Vermis_VIIIa,80 26 107,CerebellarParcunit
+320,Right_VIIIa,121 40 168,CerebellarParcunit
+321,Left_VIIIb,84 67 67,CerebellarParcunit
+322,Vermis_VIIIb,168 134 134,CerebellarParcunit
+323,Right_VIIIb,252 201 201,CerebellarParcunit
+324,Left_IX,84 50 16,CerebellarParcunit
+325,Vermis_IX,168 100 33,CerebellarParcunit
+326,Right_IX,252 151 50,CerebellarParcunit
+327,Left_X,42 0 0,CerebellarParcunit
+328,Vermis_X,84 0 0 ,CerebellarParcunit
+329,Right_X,126 0 0,CerebellarParcunit
+
+400,cbmPrecentral,185 67 130,SulciLine
+401,cbmPreculminate,66 141 74,SulciLine
+402,cbmIntraculminate,109 57 119,SulciLine
+403,cbmPrimary,118 94 82,SulciLine
+404,cbmSuperior Posterior,55 167 217,SulciLine
+405,cbmHorizontal,243 233 116,SulciLine
+406,cbmAnsoparamedian,46 55 125,SulciLine
+407,cbmPrepyramidal-Prebiventer,74 155 77,SulciLine
+408,cbmIntrabiventer,129 83 76,SulciLine
+409,cbmSecondary,44 48 118,SulciLine
+410,cbmPosterolateral,121 123 58,SulciLine
+411,cbmExtra1,169 200 169,SulciLine
+412,cbmExtra2,200 200 162,SulciLine
+413,cbmExtra3,194 171 165,SulciLine
+414,cbmExtra4,190 164 189,SulciLine
+415,cbmExtra5,167 166 200,SulciLine
