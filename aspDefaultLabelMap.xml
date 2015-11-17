@@ -81,11 +81,6 @@
   <RGBColor>205 91 69</RGBColor>
 </Label>
 <Label>
-  <Name>Left Basal Forebrain</Name>
-  <Number>75</Number>
-  <RGBColor>180 180 180</RGBColor>
-</Label>
-<Label>
   <Name>Left CO    central operculum</Name>
   <Number>113</Number>
   <RGBColor>135 206 235</RGBColor>
@@ -449,11 +444,6 @@
   <Name>Right AnG   angular gyrus</Name>
   <Number>106</Number>
   <RGBColor>205 91 69</RGBColor>
-</Label>
-<Label>
-  <Name>Right Basal Forebrain</Name>
-  <Number>76</Number>
-  <RGBColor>180 180 180</RGBColor>
 </Label>
 <Label>
   <Name>Right CO    central operculum</Name>

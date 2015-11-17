@@ -246,16 +246,6 @@
   <RGBColor>236 217 151</RGBColor>
 </Label>
 <Label>
-  <Name>Left Basal Forebrain</Name>
-  <Number>75</Number>
-  <RGBColor>180 180 180</RGBColor>
-</Label>
-<Label>
-  <Name>Right Basal Forebrain</Name>
-  <Number>76</Number>
-  <RGBColor>180 180 180</RGBColor>
-</Label>
-<Label>
   <Name>Left Corpus Callosum</Name>
   <Number>77</Number>
   <RGBColor>93 71 139</RGBColor>
