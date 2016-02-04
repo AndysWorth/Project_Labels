@@ -246,6 +246,16 @@
   <RGBColor>236 217 151</RGBColor>
 </Label>
 <Label>
+  <Name>Right New Cerebral WM</Name>
+  <Number>75</Number>
+  <RGBColor>225 225 225</RGBColor>
+</Label>
+<Label>
+  <Name>Left New Cerebral WM</Name>
+  <Number>76</Number>
+  <RGBColor>225 225 225</RGBColor>
+</Label>
+<Label>
   <Name>Left Corpus Callosum</Name>
   <Number>77</Number>
   <RGBColor>93 71 139</RGBColor>
