@@ -1,6 +1,6 @@
-300,Left_I_IV,84 0 0,CerebellarParcunit
+300,Left_I-IV,84 0 0,CerebellarParcunit
 301,Vermis_I-IV,168 0 0 ,CerebellarParcunit
-302,Right_I_IV,252 0 0,CerebellarParcunit
+302,Right_I-IV,252 0 0,CerebellarParcunit
 303,Left_V,0 84 0,CerebellarParcunit
 304,Vermis_V,0 168 0 ,CerebellarParcunit
 305,Right_V,0 252 0,CerebellarParcunit

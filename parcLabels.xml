@@ -651,7 +651,7 @@
   <RGBColor> 60  60  60</RGBColor>
 </Label>
 <Label>
-  <Name>Left I_IV</Name>
+  <Name>Left I-IV</Name>
   <Number>300</Number>
   <RGBColor>84 0 0</RGBColor>
   <Kind>CerebellarParcUnit</Kind>
@@ -663,7 +663,7 @@
   <Kind>CerebellarParcUnit</Kind>
 </Label>
 <Label>
-  <Name>Right I_IV</Name>
+  <Name>Right I-IV</Name>
   <Number>302</Number>
   <RGBColor>252 0 0</RGBColor>
   <Kind>CerebellarParcUnit</Kind>
