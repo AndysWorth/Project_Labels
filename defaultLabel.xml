@@ -256,13 +256,8 @@
   <RGBColor>225 225 225</RGBColor>
 </Label>
 <Label>
-  <Name>Left Corpus Callosum</Name>
+  <Name>Corpus Callosum</Name>
   <Number>77</Number>
-  <RGBColor>93 71 139</RGBColor>
-</Label>
-<Label>
-  <Name>Right Corpus Callosum</Name>
-  <Number>78</Number>
   <RGBColor>93 71 139</RGBColor>
 </Label>
 
