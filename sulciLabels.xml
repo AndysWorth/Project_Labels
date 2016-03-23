@@ -243,67 +243,67 @@
 <Label>
   <Name>cbmPrecentral</Name>
   <Number>400</Number>
-  <RGBColor>185 67 130</RGBColor>
+  <RGBColor>233 36 146</RGBColor>
   <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>cbmPreculminate</Name>
   <Number>401</Number>
-  <RGBColor>66 141 74</RGBColor>
+  <RGBColor>0 156 75</RGBColor>
   <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>cbmIntraculminate</Name>
   <Number>402</Number>
-  <RGBColor>109 57 119</RGBColor>
+  <RGBColor>139 50 139</RGBColor>
   <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>cbmPrimary</Name>
   <Number>403</Number>
-  <RGBColor>118 94 82</RGBColor>
+  <RGBColor>230 86 81</RGBColor>
   <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>cbmSuperior Posterior</Name>
   <Number>404</Number>
-  <RGBColor>55 167 217</RGBColor>
+  <RGBColor>0 181 239</RGBColor>
   <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>cbmHorizontal</Name>
   <Number>405</Number>
-  <RGBColor>243 233 116</RGBColor>
+  <RGBColor>247 235 107</RGBColor>
   <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>cbmAnsoparamedian</Name>
   <Number>406</Number>
-  <RGBColor>46 55 125</RGBColor>
+  <RGBColor>46 59 151</RGBColor>
   <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>cbmPrepyramidal-Prebiventer</Name>
   <Number>407</Number>
-  <RGBColor>74 155 77</RGBColor>
+  <RGBColor>0 171 77</RGBColor>
   <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>cbmIntrabiventer</Name>
   <Number>408</Number>
-  <RGBColor>129 83 76</RGBColor>
+  <RGBColor>157 83 79</RGBColor>
   <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>cbmSecondary</Name>
   <Number>409</Number>
-  <RGBColor>44 48 118</RGBColor>
+  <RGBColor>47 51 145</RGBColor>
   <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>cbmPosterolateral</Name>
   <Number>410</Number>
-  <RGBColor>121 123 58</RGBColor>
+  <RGBColor>127 130 51</RGBColor>
   <Kind>SulciLine</Kind>
 </Label>
 <Label>
