@@ -73,12 +73,12 @@
 <Label>
   <Name>Left Cerebellum Exterior</Name>
   <Number>39</Number>
-  <RGBColor>96 204 96</RGBColor>
+  <RGBColor>255 145 64</RGBColor>
 </Label>
 <Label>
   <Name>Right Cerebellum Exterior</Name>
   <Number>38</Number>
-  <RGBColor>96 204 96</RGBColor>
+  <RGBColor>255 145 64</RGBColor>
 </Label>
 <Label>
   <Name>Left Cerebellum White Matter</Name>
