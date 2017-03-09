@@ -260,5 +260,15 @@
   <Number>77</Number>
   <RGBColor>93 71 139</RGBColor>
 </Label>
+<Label>
+  <Name>Right whole vermis</Name>
+  <Number>78</Number>
+  <RGBColor>249 239 210</RGBColor>
+</Label>
+<Label>
+  <Name>Left whole vermis</Name>
+  <Number>79</Number>
+  <RGBColor>249 239 210</RGBColor>
+</Label>
 
 </LabelList>
