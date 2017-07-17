@@ -270,5 +270,15 @@
   <Number>79</Number>
   <RGBColor>249 239 210</RGBColor>
 </Label>
+<Label>
+  <Name>Right mulligan</Name>
+  <Number>98</Number>
+  <RGBColor>113 76 33</RGBColor>
+</Label>
+<Label>
+  <Name>Left mulligan</Name>
+  <Number>99</Number>
+  <RGBColor>113 76 33</RGBColor>
+</Label>
 
 </LabelList>
