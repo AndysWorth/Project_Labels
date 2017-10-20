@@ -4,281 +4,337 @@
   <Name>Unlabeled</Name>
   <Number>1</Number>
   <RGBColor>0 0 0</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>3rd Ventricle</Name>
   <Number>4</Number>
   <RGBColor>204 182 142</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>4th Ventricle</Name>
   <Number>11</Number>
   <RGBColor>42 204 164</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>5th Ventricle</Name>
   <Number>15</Number>
   <RGBColor>120 190 150</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>Left icc</Name>
   <Number>33</Number>
   <RGBColor>93 71 139</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>Right icc</Name>
   <Number>34</Number>
   <RGBColor>93 71 139</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>Brain Stem</Name>
   <Number>35</Number>
   <RGBColor>119 159 176</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>CSF</Name>
   <Number>46</Number>
   <RGBColor>60 60 60</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>Left Accumbens Area</Name>
   <Number>30</Number>
   <RGBColor>255 165 0</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>Right Accumbens Area</Name>
   <Number>23</Number>
   <RGBColor>255 165 0</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>Left Amygdala</Name>
   <Number>32</Number>
   <RGBColor>103 255 255</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>Right Amygdala</Name>
   <Number>31</Number>
   <RGBColor>103 255 255</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>Left Caudate</Name>
   <Number>37</Number>
   <RGBColor>122 186 220</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>Right Caudate</Name>
   <Number>36</Number>
   <RGBColor>122 186 220</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>Left Cerebellum Exterior</Name>
   <Number>39</Number>
   <RGBColor>255 145 64</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>Right Cerebellum Exterior</Name>
   <Number>38</Number>
   <RGBColor>255 145 64</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>Left Cerebellum White Matter</Name>
   <Number>41</Number>
   <RGBColor>220 248 164</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>Right Cerebellum White Matter</Name>
   <Number>40</Number>
   <RGBColor>220 248 164</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>Left Cerebral Exterior</Name>
   <Number>43</Number>
   <RGBColor>205 62 78</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>Right Cerebral Exterior</Name>
   <Number>42</Number>
   <RGBColor>205 62 78</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>Left Cerebral White Matter</Name>
   <Number>45</Number>
   <RGBColor>225 225 225</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>Right Cerebral White Matter</Name>
   <Number>44</Number>
   <RGBColor>225 225 225</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>Left Hippocampus</Name>
   <Number>48</Number>
   <RGBColor>220 216 20</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>Right Hippocampus</Name>
   <Number>47</Number>
   <RGBColor>220 216 20</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>Left Inf Lat Vent</Name>
   <Number>50</Number>
   <RGBColor>196 58 250</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>Right Inf Lat Vent</Name>
   <Number>49</Number>
   <RGBColor>196 58 250</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>Left Insula</Name>
   <Number>65</Number>
   <RGBColor>80 196 98</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>Right Insula</Name>
   <Number>66</Number>
   <RGBColor>80 196 98</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>Left Lateral Ventricle</Name>
   <Number>52</Number>
   <RGBColor>120 18 134</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>Right Lateral Ventricle</Name>
   <Number>51</Number>
   <RGBColor>120 18 134</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>Left Lesion</Name>
   <Number>54</Number>
   <RGBColor>255 165 0</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>Right Lesion</Name>
   <Number>53</Number>
   <RGBColor>255 165 0</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>Left Operculum</Name>
   <Number>67</Number>
   <RGBColor>60 58 210</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>Right Operculum</Name>
   <Number>68</Number>
   <RGBColor>60 58 210</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>Left Pallidum</Name>
   <Number>56</Number>
   <RGBColor>12 48 255</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>Right Pallidum</Name>
   <Number>55</Number>
   <RGBColor>12 48 255</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>Left Putamen</Name>
   <Number>58</Number>
   <RGBColor>236 13 176</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>Right Putamen</Name>
   <Number>57</Number>
   <RGBColor>236 13 176</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>Left Thalamus Proper</Name>
   <Number>60</Number>
   <RGBColor>0 118 14</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>Right Thalamus Proper</Name>
   <Number>59</Number>
   <RGBColor>0 118 14</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>Left Ventral DC</Name>
   <Number>62</Number>
   <RGBColor>165 42 42</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>Right Ventral DC</Name>
   <Number>61</Number>
   <RGBColor>165 42 42</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>Optic Chiasm</Name>
   <Number>69</Number>
   <RGBColor>255 255 255</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>Left vessel</Name>
   <Number>64</Number>
   <RGBColor>160 32 240</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>Right vessel</Name>
   <Number>63</Number>
   <RGBColor>160 32 240</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>Cerebellar Vermal Lobules I-V</Name>
   <Number>71</Number>
   <RGBColor>184 237 194</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>Cerebellar Vermal Lobules VI-VII</Name>
   <Number>72</Number>
   <RGBColor>180 231 250</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>Cerebellar Vermal Lobules VIII-X</Name>
   <Number>73</Number>
   <RGBColor>225 183 231</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>Vitamin E Tablet</Name>
   <Number>74</Number>
   <RGBColor>236 217 151</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>Right New Cerebral WM</Name>
   <Number>75</Number>
   <RGBColor>225 225 225</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>Left New Cerebral WM</Name>
   <Number>76</Number>
   <RGBColor>225 225 225</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>Corpus Callosum</Name>
   <Number>77</Number>
   <RGBColor>93 71 139</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>Right whole vermis</Name>
   <Number>78</Number>
   <RGBColor>249 239 210</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>Left whole vermis</Name>
   <Number>79</Number>
   <RGBColor>249 239 210</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>Right mulligan</Name>
   <Number>98</Number>
   <RGBColor>113 76 33</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 <Label>
   <Name>Left mulligan</Name>
   <Number>99</Number>
   <RGBColor>113 76 33</RGBColor>
+  <Kind>GeneralLabel</Kind>
 </Label>
 
 </LabelList>

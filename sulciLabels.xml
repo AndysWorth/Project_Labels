@@ -4,241 +4,289 @@
   <Name>aals</Name>
   <Number>2</Number>
   <RGBColor>50 205 50</RGBColor>
+  <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>ahls</Name>
   <Number>3</Number>
   <RGBColor>255 160 122</RGBColor>
+  <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>anterior_occipital</Name>
   <Number>86</Number>
   <RGBColor>0  160  96</RGBColor>
+  <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>calcarine</Name>
   <Number>5</Number>
   <RGBColor>127 255 212</RGBColor>
+  <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>central</Name>
   <Number>6</Number>
   <RGBColor>238   0   0</RGBColor>
+  <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>central_insular</Name>
   <Number>7</Number>
   <RGBColor>200 160 223</RGBColor>
+  <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>cingulate</Name>
   <Number>8</Number>
   <RGBColor> 34 139  34</RGBColor>
+  <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>circular</Name>
   <Number>9</Number>
   <RGBColor>208  32 144</RGBColor>
+  <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>collateral</Name>
   <Number>10</Number>
   <RGBColor>173 255  47</RGBColor>
+  <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>first_transverse</Name>
   <Number>12</Number>
   <RGBColor>240 230 140</RGBColor>
+  <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>frontomarginal</Name>
   <Number>80</Number>
   <RGBColor>160  32 240</RGBColor>
+  <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>Heschls</Name>
   <Number>13</Number>
   <RGBColor>173 216 230</RGBColor>
+  <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>inferior_frontal</Name>
   <Number>14</Number>
   <RGBColor> 50 205  50</RGBColor>
+  <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>inferior_rostral</Name>
   <Number>81</Number>
   <RGBColor>255  99  35</RGBColor>
+  <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>inferior_temporal</Name>
   <Number>82</Number>
   <RGBColor>255   0 255</RGBColor>
+  <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>intraparietal</Name>
   <Number>16</Number>
   <RGBColor>176  48  96</RGBColor>
+  <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>lateral</Name>
   <Number>85</Number>
   <RGBColor>67  68  217</RGBColor>
+  <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>lateral_occipital</Name>
   <Number>18</Number>
   <RGBColor>245 222 179</RGBColor>
+  <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>lateral_orbital</Name>
   <Number>83</Number>
   <RGBColor>255 165   0</RGBColor>
+  <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>occ_temporal</Name>
   <Number>19</Number>
   <RGBColor>205  91  69</RGBColor>
+  <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>olfactory</Name>
   <Number>20</Number>
   <RGBColor>255 192 203</RGBColor>
+  <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>par_occipital</Name>
   <Number>21</Number>
   <RGBColor>238 130 238</RGBColor>
+  <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>pals</Name>
   <Number>22</Number>
   <RGBColor>255 160 122</RGBColor>
+  <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>phls</Name>
   <Number>24</Number>
   <RGBColor>176 48 96</RGBColor>
+  <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>primary_inter</Name>
   <Number>17</Number>
   <RGBColor>95 158 160</RGBColor>
+  <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>postcentral</Name>
   <Number>25</Number>
   <RGBColor>238 201   0</RGBColor>
+  <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>precentral</Name>
   <Number>26</Number>
   <RGBColor>218 112 214</RGBColor>
+  <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>subparietal</Name>
   <Number>27</Number>
   <RGBColor>250 128 114</RGBColor>
+  <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>superior_frontal</Name>
   <Number>28</Number>
   <RGBColor>255  62 150</RGBColor>
+  <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>superior_rostral</Name>
   <Number>84</Number>
   <RGBColor>  0 206 209</RGBColor>
+  <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>superior_temporal</Name>
   <Number>29</Number>
   <RGBColor>255  0  0</RGBColor>
+  <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>lhos</Name>
   <Number>87</Number>
   <RGBColor>188 210 238</RGBColor>
+  <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>mhos</Name>
   <Number>88</Number>
   <RGBColor>238 92 66</RGBColor>
+  <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>superior_vermal_sulcus</Name>
   <Number>89</Number>
   <RGBColor>102 153 49</RGBColor>
+  <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>central_vermal_sulcus</Name>
   <Number>90</Number>
   <RGBColor>160 17 159</RGBColor>
+  <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>inferior_vermal_sulcus</Name>
   <Number>91</Number>
   <RGBColor>25 161 161</RGBColor>
+  <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>lateral_vermal_sulcus</Name>
   <Number>92</Number>
   <RGBColor>157 29 29</RGBColor>
+  <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>thos</Name>
   <Number>93</Number>
   <RGBColor>157 29 29</RGBColor>
+  <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>RED</Name>
   <Number>1997</Number>
   <RGBColor>255 000 000</RGBColor>
+  <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>YELLOW</Name>
   <Number>1998</Number>
   <RGBColor>255 255 000</RGBColor>
+  <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>CYAN</Name>
   <Number>1999</Number>
   <RGBColor>000 255 255</RGBColor>
+  <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>frotemlin</Name>
   <Number>232</Number>
   <RGBColor>255 0 255</RGBColor>
+  <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>froparlin</Name>
   <Number>233</Number>
   <RGBColor>255 0 255</RGBColor>
+  <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>partemlin</Name>
   <Number>234</Number>
   <RGBColor>255 0 255</RGBColor>
+  <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>parocclin</Name>
   <Number>235</Number>
   <RGBColor>255 0 255</RGBColor>
+  <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>occtemlin</Name>
   <Number>236</Number>
   <RGBColor>255 0 255</RGBColor>
+  <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>EDITS_YELLOW</Name>
   <Number>901</Number>
   <RGBColor>255 255 000</RGBColor>
+  <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>EDITS_CYAN</Name>
   <Number>902</Number>
   <RGBColor>000 255 255</RGBColor>
+  <Kind>SulciLine</Kind>
 </Label>
 <Label>
   <Name>cbmPrecentral</Name>
