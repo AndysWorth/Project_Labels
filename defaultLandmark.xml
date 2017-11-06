@@ -135,5 +135,40 @@
   <RGBColor>0 255 255</RGBColor>
   <XZYLocation> -1.00  -1.00  -1.00</XZYLocation>
 </Landmark>
+<Landmark>
+  <Name>Fastigium</Name>
+  <RGBColor>255 0 255</RGBColor>
+  <XZYLocation> -1.00  -1.00  -1.00</XZYLocation>
+</Landmark>
+<Landmark>
+  <Name>CBM_Anterior</Name>
+  <RGBColor>255 0 255</RGBColor>
+  <XZYLocation> -1.00  -1.00  -1.00</XZYLocation>
+</Landmark>
+<Landmark>
+  <Name>CBM_Inferior</Name>
+  <RGBColor>255 0 255</RGBColor>
+  <XZYLocation> -1.00  -1.00  -1.00</XZYLocation>
+</Landmark>
+<Landmark>
+  <Name>CBM_Left</Name>
+  <RGBColor>255 0 255</RGBColor>
+  <XZYLocation> -1.00  -1.00  -1.00</XZYLocation>
+</Landmark>
+<Landmark>
+  <Name>CBM_Posterior</Name>
+  <RGBColor>255 0 255</RGBColor>
+  <XZYLocation> -1.00  -1.00  -1.00</XZYLocation>
+</Landmark>
+<Landmark>
+  <Name>CBM_Right</Name>
+  <RGBColor>255 0 255</RGBColor>
+  <XZYLocation> -1.00  -1.00  -1.00</XZYLocation>
+</Landmark>
+<Landmark>
+  <Name>CBM_Superior</Name>
+  <RGBColor>255 0 255</RGBColor>
+  <XZYLocation> -1.00  -1.00  -1.00</XZYLocation>
+</Landmark>
 
 </LandmarkList>
